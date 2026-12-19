@@ -33,6 +33,8 @@ jobs:
           python scripts/agente.py --test
           python scripts/buscar.py --test
 
+      # Si configurás EMAIL_USER y EMAIL_APP_PASSWORD como secrets del repo, agregale
+      # --enviar --max N a este comando; sin ellos, diario.py deja todo como borradores .eml.
       - name: Buscar y registrar
         run: python scripts/diario.py --detalle
 
